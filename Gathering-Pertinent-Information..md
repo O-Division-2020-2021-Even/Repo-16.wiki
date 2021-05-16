@@ -19,8 +19,7 @@ A smart lock is a Wi-Fi or Bluetooth-enabled smart devices gadget that allows us
 ### 1) Biometric Safe Locker
 
 Godrej's E-Bio safe locker is a small and attractive safe that protects your valuables with the most special and complicated key design : your fingerprint.
- ![A product by godrej](https://www.google.co.in/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUwVanwm4XZo&psig=AOvVaw0-dgf5F-vjO9DgF_QzMx5u&ust=1621259977013000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICuiqOuzvACFQAAAAAdAAAAABAK)
-
+![A product by godrej](https://i.ytimg.com/vi/UwVanwm4XZo/maxresdefault.jpg)
 ### References
 1)https://www.google.co.in/search?q=+what+are+biometric+safe+locker&sxsrf=ALeKk034hrqwun0Q6PXgpaLIkg1bt5pBLg%3A1621172622446&ei=jiGhYK3RGpSfmgfumrC4Dw&oq=+what+are+biometric+safe+locker&gs_lcp=Cgdnd3Mtd2l6EAMyBQgAEM0CMgUIABDNAjoHCCMQsAMQJzoHCAAQRxCwAzoECCMQJzoCCAA6BggAEAcQHjoGCAAQCBAeUK8fWK41YLU8aAFwAngAgAHmAogByhOSAQcwLjcuMS4zmAEAoAEBqgEHZ3dzLXdpesgBCcABAQ&sclient=gws-wiz&ved=0ahUKEwit0J7Sqs7wAhWUj-YKHW4NDPcQ4dUDCA4&uact=5
 
