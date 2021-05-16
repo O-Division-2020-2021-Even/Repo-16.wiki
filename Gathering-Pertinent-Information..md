@@ -33,9 +33,6 @@ Debit/credit cards can be used to unlock and enter a safe equipped with an advan
 
 
 
-### References
-1)https://www.google.co.in/search?q=+what+are+biometric+safe+locker&sxsrf=ALeKk034hrqwun0Q6PXgpaLIkg1bt5pBLg%3A1621172622446&ei=jiGhYK3RGpSfmgfumrC4Dw&oq=+what+are+biometric+safe+locker&gs_lcp=Cgdnd3Mtd2l6EAMyBQgAEM0CMgUIABDNAjoHCCMQsAMQJzoHCAAQRxCwAzoECCMQJzoCCAA6BggAEAcQHjoGCAAQCBAeUK8fWK41YLU8aAFwAngAgAHmAogByhOSAQcwLjcuMS4zmAEAoAEBqgEHZ3dzLXdpesgBCcABAQ&sclient=gws-wiz&ved=0ahUKEwit0J7Sqs7wAhWUj-YKHW4NDPcQ4dUDCA4&uact=5
-2)https://shop.godrejsecure.com/product_details.php?id=276
 
 
 
@@ -78,13 +75,9 @@ Debit/credit cards can be used to unlock and enter a safe equipped with an advan
 
 
 
+## DIY PROJECTS:
 
-
-
-
-_**DIY PROJECTS:**_
-
-**Cardboard locker using password:**
+### Cardboard locker using password:
 
 
 It is a type of smart locker. This is a locker in which push on-off switches, a battery, and a motor are used in order to make it.
@@ -106,7 +99,9 @@ This is the type of smart locker where a user uses his fingerprint in order to u
 
 
 
-
+### References
+1)https://www.google.co.in/search?q=+what+are+biometric+safe+locker&sxsrf=ALeKk034hrqwun0Q6PXgpaLIkg1bt5pBLg%3A1621172622446&ei=jiGhYK3RGpSfmgfumrC4Dw&oq=+what+are+biometric+safe+locker&gs_lcp=Cgdnd3Mtd2l6EAMyBQgAEM0CMgUIABDNAjoHCCMQsAMQJzoHCAAQRxCwAzoECCMQJzoCCAA6BggAEAcQHjoGCAAQCBAeUK8fWK41YLU8aAFwAngAgAHmAogByhOSAQcwLjcuMS4zmAEAoAEBqgEHZ3dzLXdpesgBCcABAQ&sclient=gws-wiz&ved=0ahUKEwit0J7Sqs7wAhWUj-YKHW4NDPcQ4dUDCA4&uact=5
+2)https://shop.godrejsecure.com/product_details.php?id=276
 
 
 
