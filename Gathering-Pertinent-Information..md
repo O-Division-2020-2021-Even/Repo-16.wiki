@@ -82,6 +82,34 @@ Debit/credit cards can be used to unlock and enter a safe equipped with an advan
 
 
 
-DIY PROJECTS:
-Cardboard locker using password:
+_**DIY PROJECTS:**_
+
+**Cardboard locker using password:**
+
+
+It is a type of smart locker. This is a locker in which push on-off switches, a battery, and a motor are used in order to make it.
+As the name says there is a password for this locker and opens only when we enter the correct password. It is a portable one and is used for storing valuable things.
+
+
 ![](https://i.pinimg.com/564x/80/e0/3e/80e03e42c57da663c5666d0d5537272c.jpg)
+
+
+_**Fingerprint smart locker:**_
+
+
+
+This is the type of smart locker where a user uses his fingerprint in order to unlock the locker. This is a kind of safe locker that does its job perfectly. A fingerprint sensor is used which is used to scan the fingerprint.  A servo motor, a high power battery, and an Arduino Uno are used in order to prepare it.
+
+
+![](https://i.pinimg.com/564x/ed/85/c1/ed85c1678e47d7f4be5b96de52db7278.jpg)
+
+
+
+
+
+
+
+
+
+
+
