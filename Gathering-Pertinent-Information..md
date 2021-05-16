@@ -87,7 +87,7 @@ As the name says there is a password for this locker and opens only when we ente
 ![](https://i.pinimg.com/564x/80/e0/3e/80e03e42c57da663c5666d0d5537272c.jpg)
 
 
-_**Fingerprint smart locker:**_
+### Fingerprint smart locker:
 
 
 
