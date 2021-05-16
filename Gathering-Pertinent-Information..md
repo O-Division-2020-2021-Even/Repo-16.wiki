@@ -23,6 +23,16 @@ Godrej's E-Bio safe locker is a small and attractive safe that protects your val
 ![A product by godrej](https://i.ytimg.com/vi/UwVanwm4XZo/maxresdefault.jpg)
 ### 2)Godrej E-Swipe Locker
 
+Debit/credit cards can be used to unlock and enter a safe equipped with an advanced magnetic swipe reader. PIN also can be used to open it .
+
+![](https://s3.ap-south-1.amazonaws.com/brandbuddiez.com//5/img/product/16/276/3.png)
+
+
+
+
+
+
+
 ### References
 1)https://www.google.co.in/search?q=+what+are+biometric+safe+locker&sxsrf=ALeKk034hrqwun0Q6PXgpaLIkg1bt5pBLg%3A1621172622446&ei=jiGhYK3RGpSfmgfumrC4Dw&oq=+what+are+biometric+safe+locker&gs_lcp=Cgdnd3Mtd2l6EAMyBQgAEM0CMgUIABDNAjoHCCMQsAMQJzoHCAAQRxCwAzoECCMQJzoCCAA6BggAEAcQHjoGCAAQCBAeUK8fWK41YLU8aAFwAngAgAHmAogByhOSAQcwLjcuMS4zmAEAoAEBqgEHZ3dzLXdpesgBCcABAQ&sclient=gws-wiz&ved=0ahUKEwit0J7Sqs7wAhWUj-YKHW4NDPcQ4dUDCA4&uact=5
 
