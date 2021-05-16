@@ -15,7 +15,7 @@ A locker is a small storage space that is normally narrow. They're usually found
 
 ### WHAT IS A SMART LOCK?.
 A smart lock is a Wi-Fi or Bluetooth-enabled smart devices gadget that allows users to leave their personal belongings at home and lock and unlock doors with the touch of a finger or a voice command. Smart locks also allow you to unlock a door remotely while you're at work, allowing you to let a friend in while you're at work.
-                              ![Smart lock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGlkneiyfGCagI7MeDfUOOlgbZqbSoHHp0Mg&usqp=CAU)
+ ![Smart lock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGlkneiyfGCagI7MeDfUOOlgbZqbSoHHp0Mg&usqp=CAU)
 ## Existing Products In The Market
 ### 1) Biometric Safe Locker
 
