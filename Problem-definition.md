@@ -1,3 +1,7 @@
+# 1. Problem definition 
+## Need statement:
+Garvit jewelry shop in hubballi needs automatic safe lockers to store the jewelry and other ornaments.
+### 1.1 Question and answer
 | SL.NO | QUESTIONS | ANSWERS | OBJECTIVE/FUNCTION/CONSTRAINT |
 | ----- | --------- | ------- | ----------------------------- |
 | 1 | WHAT IS THE BUDGET FOR THE LOCKER? ?| Rs. 3000 | CONSTRAINT |
@@ -9,5 +13,35 @@
 | 7 | WHAT TYPE OF JEWELRY? | BRACELET | OBJECTIVE |
 | 8 | DO YOU WANT AN ALERT SYSTEM? | YES | FUNCTION |
 | 9 | DO YOU NEED THE LOCKER TO BE WATERPROOF? | YES | FUNCTION |
-| 10|NUMBER OF COMPARTMENTS REQUIRED IN LOCKER?|3|CONSTRAINTS|
+| 10 |NUMBER OF COMPARTMENTS REQUIRED IN LOCKER?|3|CONSTRAINTS|
+| 11 | HOW MANY VARITIES OF BRACELETES YOU WANT TO STORE  | 2| CONSTRAINT|
+
+## Identification client's objectives
+| SL.N | Objectives|
+| ---- | ----------| 
+| 1 | Machine should be automatic|
+| 2 | Machine should be portable |
+| 3 | Machine should not be accessible to multiple users|
+| 4 | Machine should be user-friendly |
+
+## Problem definition version 1.1
+Design an automatic smart locker, which should be automatic and which is not accessible to multiple users, it should be portable and user friendly.
+
+## Identify constraints 
+| SL.NO | Constraints |
+| -----|-----------|
+| 1 | Locker should be small size |
+| 2 | Locker should be fixed storage capacity |
+| 3 | Locker should fix at least three types of bracelets |
+| 4 | Locker should have 3 compartments |
+| 5 | Cost of the locker should be within Rs-3000|
+
+## Problem definition version 1.2:- 
+Design an automatic smart locker, which should be automatic and accessible to multiple users , it should be portable and user friendly. The locker should have a fixed capacity and it should be rectangle in shape. It should contain at least two varities of bracelets and it should have three compartments. The budget should not exceed than 3000.
+
+## 1.5 Establish Functions
+| SL.No | Functions |
+|----- | --------- |
+| 1 | 
+
 
