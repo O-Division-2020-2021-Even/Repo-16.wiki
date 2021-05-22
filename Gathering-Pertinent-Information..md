@@ -105,6 +105,22 @@ This is the type of smart locker where a user uses his fingerprint in order to u
 3)https://www.youtube.com/watch?v=zv4WFTeHut4
 4)https://www.youtube.com/watch?v=gpXuEghz1zc&t=200s
 
+### Cost Estimate:-
+| SL.NO | Components | cost |
+|----- | ---------- | ---- |
+| 1 | Resistors| 190 |
+| 2 | Transistor | 195 |
+| 3 | wires | 160 |
+| 4 | Heat shrink tubes | 120|
+| 5 | 12v/4A power supply | 490|
+| 6 | power socket | 200 |
+| 7 | RFID reader | 490 |
+| 8 | Adafruit FPC stick | 250 |
+| 9 | LED strip | 250 |
+| 10 | Magnet sensor | 190 |
+| 11 | Raspberry Pi + Accessories  | 420 |
+| 12 | Light Dependent Resistor | 69 |
+|    | TOTAL | 3024|
 
 
 
