@@ -9,3 +9,14 @@
 | 6 | | Store in the compartments |
 | 7 | | Glow the light after opening |
 | 8 | | Casing |
+
+## Function tree
+ |User input| Working mechanism | Casing | Alert users|
+ |---- -----|------- ---------| ------ | ----- ----- |
+ |accept the user credentials| open lock |Rectangular |glowing the light after opening|
+| | open lock | | turn of the light after closing the box |
+| |open box | | |
+| |segregate the compartments | | |
+| | close box| | |
+| |close lock | | |
+
