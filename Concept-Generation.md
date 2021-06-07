@@ -27,4 +27,5 @@
 | 2 |open lock\ close lock | Push button mechanism | Cam follower mechanism |push latch mechanism | |
 | 3 |open box\ close box | gear mechanism | linkage mechanism |slider crank mechanism | Hydraulic open/close mechanism |
 | 4 |segregate the compartments | drawers| linkage mechanism | New German mecahnism | Making slots |
-| 5 |
+| 5 | Alert the user | message | music | buzzer| glowing light |
+| 6 | casing | rectangular | square | round |others | 
