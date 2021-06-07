@@ -23,5 +23,9 @@
 ## Morphological chart
 |Sl.no| Subfunctions | Means1 | Means2 | Means3 | Means4 |
 |----| ------------ | ------ | ------ | ------ | ------ |
-
+| 1 |
+| 2 |
+| 3 |
+| 4 |
+| 5 |
 
