@@ -15,6 +15,8 @@ Garvit jewelry shop in hubballi needs automatic safe lockers to store the jewelr
 | 9 | DO YOU NEED THE LOCKER TO BE WATERPROOF? | YES | OBJECTIVE |
 | 10 |NUMBER OF COMPARTMENTS REQUIRED IN LOCKER?|3|CONSTRAINTS|
 | 11 | HOW MANY VARITIES OF BRACELETES YOU WANT TO STORE  | 2| CONSTRAINT|
+|12| WHAT MODE OF OPERATION OF MACHINE DO YOU WANT| USER CONTROLLED| FUNCTION|
+
 
 ## Identification client's objectives
 | SL.N | Objectives|
@@ -43,6 +45,11 @@ Design an automatic smart locker, which should be automatic and accessible to mu
 | SL.No | Functions |
 |----- | --------- |
 | 1 | machine must be portable|
-| 2 |
+|2| Machine must be user controlled|
+
+##Problem definition version 1.3 :-
+     The smart locker should be automatic and accessible to multiple users, it should be portable and user-friendly. The locker should have a fixed capacity and it should be rectangle in shape. It should contain at least two varieties of bracelets and it should have three compartments. The budget should not exceed 3000. The machine must be user-controlled.
+
+
 
 
