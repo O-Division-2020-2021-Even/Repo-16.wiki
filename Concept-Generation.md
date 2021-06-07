@@ -32,3 +32,6 @@
 | 4 |segregate the compartments | drawers| linkage mechanism | New German mecahnism | Making slots |
 | 5 | Alert the user | message | music | buzzer| glowing light |
 | 6 | casing | rectangular | square | round |others | 
+
+
+## Generated concepts 
