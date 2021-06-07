@@ -26,5 +26,5 @@
 | 1 |accept the user credentials | Mobile App |Finger Print Sensor| RFID  card| Using password |
 | 2 |open lock\ close lock | Push button mechanism | Cam follower mechanism |push latch mechanism | |
 | 3 |open box\ close box | gear mechanism | linkage mechanism |slider crank mechanism | Hydraulic open/close mechanism |
-| 4 |
+| 4 |segregate the compartments | drawers| linkage mechanism | New German mecahnism | Making slots |
 | 5 |
