@@ -23,9 +23,8 @@
 ## Morphological chart
 |Sl.no| Subfunctions | Means1 | Means2 | Means3 | Means4 |
 |----| ------------ | ------ | ------ | ------ | ------ |
-| 1 |
+| 1 |accept the user credentials | Mobile App |Finger Print Sensor| RFID  card| Using password |
 | 2 |
 | 3 |
 | 4 |
 | 5 |
-
