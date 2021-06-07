@@ -47,8 +47,9 @@ Design an automatic smart locker, which should be automatic and accessible to mu
 | 1 | machine must be portable|
 |2| Machine must be user controlled|
 
-##Problem definition version 1.3 :-
-     The smart locker should be automatic and accessible to multiple users, it should be portable and user-friendly. The locker should have a fixed capacity and it should be rectangle in shape. It should contain at least two varieties of bracelets and it should have three compartments. The budget should not exceed 3000. The machine must be user-controlled.
+## Problem definition version 1.3:-
+
+The smart locker should be automatic and accessible to multiple users, it should be portable and user-friendly. The locker should have a fixed capacity and it should be rectangle in shape. It should contain at least two varieties of bracelets and it should have three compartments. The budget should not exceed 3000. The machine must be user-controlled.
 
 
 
