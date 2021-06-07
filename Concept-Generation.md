@@ -1,3 +1,4 @@
+## List of functions
 | SL. No | Fuctions from user perspective | Functions from designer perspective |
 |--------|--------------------------------|-------------------------------------|
 | 1 | Open the box | Open the box |
