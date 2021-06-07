@@ -1,5 +1,5 @@
 ## List of functions
-| SL. No | Fuctions from user perspective | Functions from designer perspective |
+| SL. No | Functions from user perspective | Functions from designer perspective |
 |--------|--------------------------------|-------------------------------------|
 | 1 | Open the box | Open the box |
 | 2 | Close the box | Close the box |
@@ -12,7 +12,7 @@
 
 ## Function tree
  |User input| Working mechanism | Casing | Alert users|
- |---- -----|------- ---------| ------ | ----- ----- |
+ |---- -----| ------- ---------| ------ | ----- ----- |
  |accept the user credentials| open lock |Rectangular |glowing the light after opening|
  | | open lock | | turn of the light after closing the box |
  | |open box | | |
