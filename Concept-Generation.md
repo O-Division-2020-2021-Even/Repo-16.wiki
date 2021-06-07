@@ -11,8 +11,9 @@
 | 8 |  Casing |
 
 ## Function tree
-| User input | Working mechanism | Casing | Alert users|
-|---- -----| ------- ---------| ------ | ----- ----- |
+|User input| Working mechanism | Casing | Alert users|
+|----------| ----------------- | ------ | -----------|
+
 
 
 ## Morphological chart
