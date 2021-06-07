@@ -1,21 +1,21 @@
-``````## List of functions
+## List of functions
 | SL. No | Functions from user perspective | Functions from designer perspective |
-|--------|--------------------------------|-------------------------------------|
+|--------|---------------------------------|-------------------------------------|
 | 1 | Open the box | Open the box |
 | 2 | Close the box | Close the box |
-| 3 |  |Hold the bracelet |
-| 4 | |Open the lock |
-| 5 || Close the lock |
-| 6 | | Store in the compartments |
-| 7 | | Glow the light after opening |
-| 8 | | Casing |
+| 3 |  Hold the bracelet |
+| 4 | Open the lock |
+| 5 |Close the lock |
+| 6 |  Store in the compartments |
+| 7 |  Glow the light after opening |
+| 8 |  Casing |
 
 ## Function tree
  | User input | Working mechanism | Casing | Alert users|
  |---- -----| ------- ---------| ------ | ----- ----- |
  |accept the user credentials| open lock |Rectangular |glowing the light after opening|
- | | open lock | | turn of the light after closing the box |
- | |open box | | |
+ | | open lock |  turn of the light after closing the box |
+ | |open box | 
  | |segregate the compartments | | |
  | | close box| | |
  | |close lock | | |
