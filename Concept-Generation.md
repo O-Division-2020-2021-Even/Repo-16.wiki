@@ -13,7 +13,8 @@
 ## Function tree
 |User input| Working mechanism | Casing | Alert users|
 |----------| ----------------- | ------ | -----------|
-|accept the user credentials| open lock |Rectangular |glowing the light after opening|
+|User input | | Working mechanism | Casing | Alert users|
+ |accept the user credentials| open lock |Rectangular |glowing the light after opening|
  | | open lock |  turn of the light after closing the box |
  | |open box | 
  | |segregate the compartments | | |
