@@ -24,7 +24,7 @@
 |Sl.no| Subfunctions | Means1 | Means2 | Means3 | Means4 |
 |----| ------------ | ------ | ------ | ------ | ------ |
 | 1 |accept the user credentials | Mobile App |Finger Print Sensor| RFID  card| Using password |
-| 2 |
+| 2 |open lock\ close lock | Push button mechanism | Cam follower mechanism |push latch mechanism | |
 | 3 |
 | 4 |
 | 5 |
