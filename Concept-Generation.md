@@ -21,6 +21,7 @@
  | |close lock | | |
 
 ## Morphological chart
-|
+|Sl.no| Subfunctions | Means1 | Means2 | Means3 | Means4 |
+|----| ------------ | ------ | ------ | ------ | ------ |
 
 
