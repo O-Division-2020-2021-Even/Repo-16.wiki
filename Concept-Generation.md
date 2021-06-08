@@ -15,11 +15,9 @@
 |----------| ----------------- | ------ | -----------|
 |User input | | Working mechanism | Casing | Alert users|
  |accept the user credentials| open lock |Rectangular |glowing the light after opening|
- | | open lock |  turn of the light after closing the box |
- | |open box | 
+ | | open/close lock |  turn of the light after closing the box |
+ | |open/close box | 
  | |segregate the compartments | | |
- | | close box| | |
- | |close lock | | |
 
 
 
