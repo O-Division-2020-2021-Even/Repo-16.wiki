@@ -41,5 +41,3 @@
 ### Design 3
 ![](https://github.com/O-Division-2020-2021-Even/Repo-16/blob/main/e9e1d3f5-d5b6-4a9e-8d0a-8b842a703cea.jpg)
 
-### Design 4
-![](https://github.com/O-Division-2020-2021-Even/Repo-16/blob/main/dea1de5c-9fee-4275-a5ce-9a18737b3ff1.jpg)
