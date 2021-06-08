@@ -11,12 +11,12 @@ Garvit jewelry shop in hubballi needs automatic safe lockers to store the jewelr
 | 5 | METHOD TO UNLOCK THE LOCKER? | WIRELESS BLUETOOTH PASSWORD | OBJECTIVE |
 | 6 | WHAT IS THE SHAPE OF THE LOCKER? | RECTANGLE | OBJECTIVE |
 | 7 | WHAT TYPE OF JEWELRY? | BRACELET | OBJECTIVE |
-| 8 | DOES THE LOCKER SHOULD HAVE AN ALERT SYSTEM? | YES | FUNCTION|
+| 8 | WHAT OTHER FEATURES DO YOU NEED? | TO ALERT THE USER IN CASE SOMETHING TAKES PLACE| FUNCTION|
 | 9 | DO YOU NEED THE LOCKER TO BE WATERPROOF? | YES | OBJECTIVE |
 | 10 |NUMBER OF COMPARTMENTS REQUIRED IN LOCKER?|3|CONSTRAINTS|
 | 11 | HOW MANY VARIETIES OF BRACELETS YOU WANT TO STORE  | 2| CONSTRAINT|
 |12| WHAT MODE OF OPERATION OF MACHINE DO YOU WANT| USER CONTROLLED| FUNCTION|
-
+|13|DO U WANT THE MACHINE TO BE SAFE|YES|FUNCTION|
 
 ## Identification client's objectives
 | SL.N | Objectives|
@@ -44,8 +44,9 @@ Design an automatic smart locker, which should be automatic and accessible to mu
 ## 1.5 Establish Functions
 | SL.No | Functions |
 |----- | --------- |
-|1| Machine must be user controlled|
-|2|Alert the user|
+|1|Lock the locker safely|
+|2| Machine must be user controlled|
+|3|Alert the user|
 
 ## Problem definition version 1.3:-
 
