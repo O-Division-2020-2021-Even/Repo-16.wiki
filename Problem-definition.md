@@ -7,7 +7,7 @@ Garvit jewelry shop in hubballi needs automatic safe lockers to store the jewelr
 | 1 | WHAT IS THE BUDGET FOR THE LOCKER? ?| Rs. 3000 | CONSTRAINT |
 | 2 | SHOULD THE MACHINE BE MANUAL OR AUTOMATIC? | AUTOMATIC | OBJECTIVE |
 | 3 | DIMENSIONS OF THE SMART LOCKER? | 1feet* 1feet* 1feet | CONSTRAINT |
-| 4 | SHOULD THE MACHINE BE PORTABLE OR FIXED? | PORTABLE | OBJECTIVE |
+| 4 | SHOULD THE MACHINE BE PORTABLE OR FIXED? | PORTABLE | FUNCTION|
 | 5 | METHOD TO UNLOCK THE LOCKER? | WIRELESS BLUETOOTH PASSWORD | OBJECTIVE |
 | 6 | WHAT IS THE SHAPE OF THE LOCKER? | RECTANGLE | OBJECTIVE |
 | 7 | WHAT TYPE OF JEWELRY? | BRACELET | OBJECTIVE |
@@ -44,8 +44,8 @@ Design an automatic smart locker, which should be automatic and accessible to mu
 ## 1.5 Establish Functions
 | SL.No | Functions |
 |----- | --------- |
-
 |1| Machine must be user controlled|
+|2| Machine must be portable|
 
 ## Problem definition version 1.3:-
 
