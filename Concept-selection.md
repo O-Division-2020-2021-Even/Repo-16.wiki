@@ -23,14 +23,14 @@
 |Concepts|Objectives|Score given|Justification|
 |--------|----------|-----------|-------------|
 |1.|       |||
-||User friendly|++|It is very easy to use|
-|| Portability|+|It is portable|
-||Reusable materials|-||
-||Cost|+||
+||User friendly|++|It is very easy to use to because it has mobile authentification as nowadays it is most common that every guy knows the usasge of smartphone so that only the  user can access it  |
+|| Portability|+|It is portable such that we can carry everywhere and it is handy to use . it has good grip to hold it|
+||Reusable materials|-|the materials used here can be reused to have some other locking gadgets|
+||Cost|+| as per the cost given by the user this is the good choice so that we can approach to the constraint of the user|
 ||Aesthetics|++||
 ||
 |2.||||
-||User friendly|0| It is easy to use|
+||User friendly|0||
 ||Portability|0| It is portable|
 ||Reusable materials|0||
 ||Cost|0||
