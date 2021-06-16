@@ -1,39 +1,52 @@
-						
+## Weightage to the objectives:	
+|Sl.no|Objectives|Weightage|
+|--|--------|-------|
+|1.| User-friendly |6 |
+|2.|Portability| 9|
+|3.|Reusable materials|4|
+|4.|Cost|5|
+|5.|Aesthetics|6|
+					
  ## Pugh chart  					
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-------------------|---------|----------|----------|----------|----------|
-|Safety|9|+|	DATUM|	-|	+|
-|Ease of use|8|++|	DATUM|	+|-|
-|Portability|7|+ |DATUM|-|-|
-|Use of standard parts|	7|-|	DATUM|+|-|
-|Cost|	5|+|DATUM|+|-|
-|Score(+)||30|0|15|9|
-|Score (-)||-7|0|-21|-36|
-|Total|	|30|0|-6|-27|
+|User friendly|8|+|	DATUM|	+|+|
+|Portability|7|+ |DATUM|+|+|
+|Reusable materials|4|-|DATUM|-|-|
+|Cost|	5|+|DATUM|+|+|
+|Aesthetics|6|++|DATUM|-|+|
+|Score(+)||32|0|20|26|
+|Score (-)||-4|0|-10|-4|
+|Total|	|28|0|10|22|
 
 ## Justifications
 |Concepts|Objectives|Score given|Justification|
 |--------|----------|-----------|-------------|
-|1.|        |   | |
-|| Safety|+|It is safe|
-||Ease of use|++|It is very easy to use|
+|1.|       |||
+||User friendly|++|It is very easy to use|
 || Portability|+|It is portable|
-||Use of standard parts|-|Standard parts are not that used|
+||Reusable materials|-||
+||Cost|+||
+||Aesthetics|++||
+||
 |2.||||
-||Safety|0|It is safe|
-||Ease of use|0| It is easy to use|
+||User friendly|0| It is easy to use|
 ||Portability|0| It is portable|
-||Use of standard parts|0| It is made of standard parts|
+||Reusable materials|0||
+||Cost|0||
+||Aesthetics|0||
 |3.||||
-||Safety|-|It is not that safe|
-|| Ease of use|+|It is easy to use|
-||Portability|-|It is portable|
-||Use of standard parts|+|Standard parts are used|
+||User friendly|+|It is easy to use|
+||Portability|+|It is portable|
+||Reusable materials|-||
+||Cost|+||
+||Aesthetics|-||
 |4.||||
-||Safety|+|It is safe to use|
-||Ease of use|-| It is not that easy to use|
-||Portability|-| It is not portable|
-||Use of standard parts|-| It is not made of standard parts|
+||User friendly|+| It is not that easy to use|
+||Portability|+| It is not portable|
+||Reusable materials|-||
+||Cost|+||
+||Aesthetics|+||
 
 
 
