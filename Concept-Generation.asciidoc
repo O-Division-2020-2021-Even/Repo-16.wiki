@@ -23,7 +23,10 @@
 ## Morphological chart
 |Sl.no| Subfunctions | Means1 | Means2 | Means3 | Means4 |
 |----| ------------ | ------ | ------ | ------ | ------ |
-| 1 |accept the user credentials | Mobile App |Finger Print Sensor| RFID  card| Using password |
+
+
+|1 |accept the user credentials | Mobile App |Finger Print Sensor| RFID  card| Using password |
+|  |   |  http://proceedinteractive.com/wp-content/uploads/2017/10/Mobile-App-Development.png |https://www.makerlab-electronics.com/wp-content/uploads/2017/08/Optical-Fingerprint-Sensor-01.jpg |https://4.imimg.com/data4/SG/RB/MY-681642/rfid-id-card-500x500.jpg |https://about.fb.com/wp-content/uploads/2019/03/newsroom-hero-image-password-security.png?w=1200 | 
 | 2 |open lock\ close lock | Push button mechanism | Cam follower mechanism |push latch mechanism | |
 | 3 |open box\ close box | gear mechanism | linkage mechanism |slider crank mechanism | Hydraulic open/close mechanism |
 | 4 |segregate the compartments | drawers| linkage mechanism | New German mecahnism | Making slots |
