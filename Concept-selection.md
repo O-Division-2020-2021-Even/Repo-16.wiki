@@ -34,13 +34,13 @@
 ||Portability|0| It is also portable  but the volume which we hold feels uncomfortable|
 ||Reusable materials|0|here also the components can be reused for other locking equipments|
 ||Cost|0|here the cost becomes very expensive as we have to install fingerprint reader .hence the user doesnt prefer it |
-||Aesthetics|0| it is not the  efficient model compared to selected design|
+||Aesthetics|0| it is not the  efficient model compared to the selected design|
 |3.||||
-||User friendly|+|It is easy to use|
-||Portability|+|It is portable|
-||Reusable materials|-||
-||Cost|+||
-||Aesthetics|-||
+||User friendly|+|It is easy to use but here we use RFID card so it is unsecured that some other anonymous may take the rfid card|
+||Portability|+|It is portable but the design is not handy and is not stable when we place it on the surface.|
+||Reusable materials|-| here also the material can be reused |
+||Cost|+| here the cost becomes expensive due to the usage of RFID card reader |
+||Aesthetics|-| as per this point of view it looks good but not efficient compared to the selected model|
 |4.||||
 ||User friendly|+| It is not that easy to use|
 ||Portability|+| It is not portable|
