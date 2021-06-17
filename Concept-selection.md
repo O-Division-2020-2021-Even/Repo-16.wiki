@@ -42,11 +42,11 @@
 ||Cost|+| here the cost becomes expensive due to the usage of RFID card reader |
 ||Aesthetics|-| as per this point of view it looks good but not efficient compared to the selected model|
 |4.||||
-||User friendly|+| It is not that easy to use|
-||Portability|+| It is not portable|
-||Reusable materials|-||
-||Cost|+||
-||Aesthetics|+||
+||User friendly|+| It is not that easy to use because fingerprint reader can misused |
+||Portability|+| It is not portable because it needs a power supply without which it cant be  opened |
+||Reusable materials|-| here the materials also can be reused |
+||Cost|+| here the cost becomes more expensive from user perspective |
+||Aesthetics|+| here it is not much aesthetic in nature compared to the selected design|
 
 
 
