@@ -36,7 +36,7 @@
 | 5 | Alert the user | message | music | buzzer| glowing light |
 | | | [[https://media.giphy.com/media/ItJDU6GrlVaWuHHNla/giphy.gif]] | [[https://media1.giphy.com/media/jRZ9aoOjivJMgrRYLy/200.gif]] | | 
 
-## Generated concepts 
+**  Generated concepts 
 ***  Design 1
 
 
