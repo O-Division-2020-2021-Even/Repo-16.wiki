@@ -10,12 +10,13 @@
 | 7 |  Glow the light after opening |
 | 8 |  Casing |
 
-## Function tree
-[[https://github.com/O-Division-2020-2021-Even/Repo-16/commit/2884da676c813dcec8a9f3e0181144dbc6a69f32]]
+** Function tree
+
+[[https://github.com/O-Division-2020-2021-Even/Repo-16/blob/main/2021-06-17%20(4).png]]
 
 
 
-## Morphological chart
+**  Morphological chart
 |Sl.no| Subfunctions | Means1 | Means2 | Means3 | Means4 |
 |----| ------------ | ------ | ------ | ------ | ------ |
 
