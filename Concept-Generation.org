@@ -1,4 +1,4 @@
-** ## List of functions
+** List of functions:
 | SL. No | Functions from designer perspective |
 |--------|-------------------------------------|
 | 1  | Open the box |
