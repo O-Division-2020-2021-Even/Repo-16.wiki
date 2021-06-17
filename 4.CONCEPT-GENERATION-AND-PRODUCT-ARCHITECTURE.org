@@ -31,7 +31,7 @@
 | 5 | Alert the user | message | music | buzzer| glowing light |
 | | | [[https://media.giphy.com/media/ItJDU6GrlVaWuHHNla/giphy.gif]] | [[https://media1.giphy.com/media/jRZ9aoOjivJMgrRYLy/200.gif]] | | 
 
-**  Generated concepts 
+**  Generated concepts:
 ***  Design 1
 [[https://github.com/O-Division-2020-2021-Even/Repo-16/blob/main/9288cdf8-2fb4-47e4-a891-8be430069cfd.jpg]]
 
