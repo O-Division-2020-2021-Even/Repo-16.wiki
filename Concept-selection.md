@@ -27,14 +27,14 @@
 || Portability|+|It is portable such that we can carry everywhere and it is handy to use . it has good grip to hold it|
 ||Reusable materials|-|the materials used here can be reused to have some other locking gadgets|
 ||Cost|+| as per the cost given by the user this is the good choice so that we can approach to the constraint of the user|
-||Aesthetics|++||
+||Aesthetics|++| it is the most efficient model|
 ||
 |2.||||
-||User friendly|0||
-||Portability|0| It is portable|
-||Reusable materials|0||
-||Cost|0||
-||Aesthetics|0||
+||User friendly|0| as commpared to selected design it is the design whichis not much securable|
+||Portability|0| It is also portable  but the volume which we hold feels uncomfortable|
+||Reusable materials|0|here also the components can be reused for other locking equipments|
+||Cost|0|here the cost becomes very expensive as we have to install fingerprint reader .hence the user doesnt prefer it |
+||Aesthetics|0| it is not the  efficient model compared to selected design|
 |3.||||
 ||User friendly|+|It is easy to use|
 ||Portability|+|It is portable|
