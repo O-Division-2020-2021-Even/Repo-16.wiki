@@ -37,11 +37,9 @@
 | | | [[https://media.giphy.com/media/ItJDU6GrlVaWuHHNla/giphy.gif]] | [[https://media1.giphy.com/media/jRZ9aoOjivJMgrRYLy/200.gif]] | | 
 
 ## Generated concepts 
-### Design 1
+***  Design 1
 
 
-### Design 2
-
-
-### Design 3
+***  Design 2
+***  Design 3
 *** Design 4
